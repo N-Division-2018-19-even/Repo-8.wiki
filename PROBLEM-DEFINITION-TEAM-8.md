@@ -8,18 +8,18 @@
 
 Questions such as| Answers | Category
 -|-|-
-1.Where to install the gaming machine?| Shopping mall | Client's objectives
+1.Where do you need to install the gaming machine?| Shopping mall | Client's objectives
 2.What is the primary requirement to manufacture the machine?| The machine should be Rugged | Client's objectives
-3.Who all can access the machine?| Customers of age group above 3 years| Client's objectives
+3.Who all can play the gaming machine?| Customers of age group above 3 years| Client's objectives
 4.For what purpose is the machine developed? | Entertainment | Client's objectives
-1.For what maximum weight is the prototype designed?| 5 KG | Constraints
-2.What is the duration for each game?|1 min| Constraints
-3.What is the estimated budget of this project?| Rs 4,000| Constraints
-4.What should be the dimensions of the machine?|20*20*20| Constraints
-5.What is the Time duration required for completion of the project?| 2 months | Constraints
-1.What all gestures can the machine detect?| Wireless| Establish functions
-2.Does the machine count the number of points at the end?| Yes | Establish functions
-3.What all things can it detect?| coins | Establish functions
+5.For what maximum weight is the prototype designed?| 5 Kg| Constraints
+6.What is the duration for each game?|1 min| Constraints
+7.What is the  budget of this project?| Rs 4,000| Constraints
+8.What should be the dimensions of the machine?|20*20*20| Constraints
+9.What is the time duration required for completion of the project?| 2 months | Constraints
+10.What all gestures can the machine detect?| Wireless| Establish functions
+11.Does the machine count the number of points at the end?| Yes | Establish functions
+12.What all things can it detect?| coins | Establish functions
 
 
 ### Obtain the information through basic survey and customer interaction and arrive at requirements
@@ -63,9 +63,6 @@ rugged|0|0|0|0|***
 3. economical
 4. Rugged
 
-### Based on the information gathered through interaction with client , initial survey and completing phase 1.1 the problem definition is formulated as follows
-
-
 
 ### Problem definition version 1.1
 ### "Design a gesture-controlled gaming machine which ensures safe operations and should be user-friendly , as well as economical and rugged". 
@@ -79,9 +76,9 @@ rugged|0|0|0|0|***
 
 3.Time duration for the completion of project should not exceed 2 months.
 
-4.Dimensions of the machine should
+4.Dimensions of the machine should be 20*20*20
 
-### revised problem definition :
+### Revised problem definition 1.2:
 
 
 ###  "Design a gesture-controlled gaming machine which ensures safe operations and should be user-friendly , as well as economical and rugged . The cost of the machine should not exceed INR 4000 and should have a compatible weight of maximum 4 Kg and dimensions nearly 20*20*20. The project should be completed within 2 months".
