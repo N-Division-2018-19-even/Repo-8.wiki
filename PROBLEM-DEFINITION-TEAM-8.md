@@ -15,7 +15,7 @@ Questions such as| Answers | Category
 5.For what maximum weight is the prototype designed?| 5 Kg| Constraints
 6.What is the duration for each game?|1 min| Constraints
 7.What is the  budget of this project?| Rs 4,000| Constraints
-8.What should be the dimensions of the machine?|20*20*20| Constraints
+8.What should be the dimensions of the machine?|20-17-26| Constraints
 9.What is the time duration required for completion of the project?| 2 months | Constraints
 10.What all gestures can the machine detect?| Wireless| Establish functions
 11.Does the machine count the number of points at the end?| Yes | Establish functions
