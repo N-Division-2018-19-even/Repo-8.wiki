@@ -48,7 +48,7 @@ project and implement it. These sites have also given us idea about tools that c
 
 
 
-It is a simple gaming machine made from cardboard , which has zig-zag pattern made using parabolic cut cardboard ,which makes the gaming interesting , further its controlled by a button powered by air-pressure  which is controlled by the gamer. After it passes all  stages  it goes through a fancy roller down the lane ,concluded the game has ended.
+It is a simple gaming machine made from cardboard , which has zig-zag pattern randomly assigned made using parabolic cut cardboard ,which makes the gaming interesting , further its controlled by a button which is a touch pad sensor which includes ardunio sensing  which is controlled by the gamer. After it passes all stages it goes through a fancy roller down the lane ,concluded the game has ended, a display console LCD is designed to display the no of points scored in 3-min.
 
 
 ### 2)	Potato cannon
@@ -58,21 +58,22 @@ https://www.youtube.com/watch?v=nZb_PKEubB8
 
 
 
-A potato cannon (sometimes known as a spud gun, not to be confused with a toy of same name) is a pipe-based cannon which uses air pressure (pneumatic), or combustion of a flammable gas (aerosol, propane, etc.), to launch projectiles at high speeds.] They are built to fire chunks of potato, as a hobby, or to fire other sorts of projectiles, for practical use. Projectiles or failing guns can be dangerous and result in life-threatening injuries, including cranial fractures, enucletion and blindness if a person is hit. 
+A potato cannon is a PVC designed missile which is of proxy 2-inches of barrel thickness and 4-feet.in length 
+ it has a spark ignition chamber at the separate lower bottom which has a intake of 'Air-Spray'  (aerosol, propane, etc.),every single time of loading and firing , combustion of firing is enough to launch the potato to a distance of at-least 25-30 feet  the potato needs to be stuffed into the long barrel and its ready to FIRE!!! .They are built to fire chunks of potato, as a hobby, or to fire other sorts of projectiles, for practical use. Projectiles or failing guns can be dangerous and result in life-threatening injuries, including cranial fractures, enucletion and blindness if a person is hit. 
 
 ### 3.Fidget spinner tachometer
 ![](https://i.ytimg.com/vi/3vF9l3__l_k/maxresdefault.jpg)
 
 
 
-The software for the fidget spinner tachometer is an Arduino sketch that's included in the Adafruit Circuit Playgroundlibrary. Make sure you've installed the Ada-fruit Circuit Playground library , either using the Arduino library manager.  
+its main principle is 'HALL EFFECT'-sensor , neodymium magnet , ardunio-uno board , LCD 1602 . The magnets are fixed to the fidget spinner and a sensor which is connected to both breadboard and ardunio senses the magnet as detection and displays a led blinking while the presence of rotation for the hall-effect production it has (VCC,GND,VOUT) then when the rpm is measured in the LCD (lacthometer bar)display its initial magnetization shows around 60 rpm and it has a basic range of 540-960 rpm highest recorded till now is  1240 rpm.
 ### 4. MAKERbuino - a DIY game console
-https://www.youtube.com/watch?v=roSKvLbrUek
-![](https://www.makerbuino.com/wp-content/uploads/2018/08/cropped_768x407.jpg)
+![image](https://user-images.githubusercontent.com/46933481/52217578-ba89c880-28be-11e9-80ff-7fe88f1e5c5e.png)
 
+https://www.youtube.com/watch?v=8hlQ0MiowN8&t=7s
 
- It is based on Arduino and compatible with Gamebuino. The MAKER-buino project encourages and helps people learn STEM (Science, Technology, Engineering and Mathematics) in a fun and interesting way. MAKER-buino allows you to develop your hardware and software skills. Make video games, explore new hardware solutions, learn from numerous tutorials and share your work with the community. MAKER-buino’s hardware and software are are extremely hackable. The kit was designed to encourage you to make new content and extensions for it. Therefore, building the MAKER-buino kit is only the beginning. Program a cool retro game, add an extra analog stick, connect a-GSM module, use your MAKER-buino to control a quadcopter, add a Wi-Fi module and connect it to the internet.
-
+ Ardunio uno,4-photo sensors,4-mini servo motors,4-artificial fingers,relay, are the basic instruments its has the basic principle. 
+||sensors--processing--touch|| LDR are connected to the backboard and connected to voltage divided biased to control change in resistance of the LDR to voltage change , the electrodes apply little low voltage to the conduction carrying current establishing a uniform electrical field, when fingers strike small charge is transferred to the fingers creating voltage drop, recorded by controller.// here instead of fingers we use ground pin control to ardunio which are indeed attached to coins .
 
 
 ## 4Q) What all components & sub-components do you feel are needed for your project?
