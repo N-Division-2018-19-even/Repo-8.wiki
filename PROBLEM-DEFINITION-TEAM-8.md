@@ -41,7 +41,7 @@ prepare a list of design objectives
 
 ## Pair-Wise Comparison Chart (PCC)
 
-Objectives|safety|economical|user-friendly|rugged|score
+Objectives|safety|standard parts|user-friendly|rugged|score
 -|-|-|-|-|-
 safety|***|1|1|1|3
 standard parts|0|***|0|1|1
@@ -51,13 +51,12 @@ rugged|0|0|0|0|***
 
 ## Rank the objectives in order of decreasing value of importance and the list is
 1. Safety
-2. 
+2. standard parts
 3. economical
 4. Rugged
 
 ### Problem definition version 1.1
-### "Design a gesture-controlled gaming machine which ensures safe operations and should be user-friendly , as well as economical and rugged, the parts should be replaceable". 
-
+### "Design a gesture-controlled gaming machine which ensures safe operations and should be user-friendly ,the parts should be replaceable as well as economical and rugged".
 
 
 ### 1.3 Identify constraints 
@@ -72,7 +71,7 @@ rugged|0|0|0|0|***
 ### Revised problem definition 1.2:
 
 
-###  "Design a gesture-controlled gaming machine which ensures safe operations and should be user-friendly , as well as economical and rugged . The cost of the machine should not exceed INR 4000 and should have a compatible weight of maximum 4 Kg and dimensions nearly 20inch-17inch-26inch. The project should be completed within 2 months".
+###  "Design a gesture-controlled gaming machine which ensures safe operations and should be user-friendly , as well as economical and rugged . The cost of the machine should not exceed INR 4000 and should have a compatible weight of maximum 4 Kg and dimensions nearly 20inch-17inch-26inch parts used should be so that they can be replaceable, The project should be completed within 2 months".
 
 
 
@@ -84,7 +83,7 @@ rugged|0|0|0|0|***
 ### Problem definition version 1.3 
 
 
-### "Design a gesture-controlled gaming machine which ensures safe operations and should be user-friendly , as well as economical and rugged . It should be able to detect the gestures in the form of wireless and also detect the points to play the game.The machine at the end should be able to count the number of points.The weight of the machine should not exceed 5 kg with the dimension 20inch-17inch-26inch.The cost of the machine should not exceed INR 4000 and the should be completed within 2 months".
+### "Design a gesture-controlled gaming machine which ensures safe operations and should be user-friendly , as well as economical and rugged replaceable parts are to be used. It should be able to detect the gestures in the form of wireless and also detect the points to play the game.The machine at the end should be able to count the number of points.The weight of the machine should not exceed 5 kg with the dimension 20inch-17inch-26inch.The cost of the machine should not exceed INR 4000 and the should be completed within 2 months,wireless connectivity must function smoothly ". 
 
 
 
