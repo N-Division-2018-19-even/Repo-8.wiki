@@ -30,10 +30,10 @@ prepare a list of design objectives
 
  sl.no | Objectives 
 -|-
-01.|rack and pinon are used to randomly move the ball.
+01.|Rack and pinon are used to randomly move the ball.
 02.|If a ball drops into the collector just after the drop ,the display console should add-up a point
 03.|Gaming machine must be rugged
-04.|the connectivity of the device(connected) should be smooth enough to control.
+04.|The connectivity of the device(connected) should be smooth enough to control.
 
 
 ### 1.2 Prioritize the identified design objectives
@@ -44,19 +44,19 @@ prepare a list of design objectives
 Objectives|safety|economical|user-friendly|rugged|score
 -|-|-|-|-|-
 safety|***|1|1|1|3
-economical|0|***|0|1|1
+standard parts|0|***|0|1|1
 user-friendly|0|1|1|***|2
 rugged|0|0|0|0|***
 
 
 ## Rank the objectives in order of decreasing value of importance and the list is
 1. Safety
-2. timing consuming ,
+2. 
 3. economical
 4. Rugged
 
 ### Problem definition version 1.1
-### "Design a gesture-controlled gaming machine which ensures safe operations and should be user-friendly , as well as economical and rugged". 
+### "Design a gesture-controlled gaming machine which ensures safe operations and should be user-friendly , as well as economical and rugged, the parts should be replaceable". 
 
 
 
@@ -77,7 +77,7 @@ rugged|0|0|0|0|***
 
 
 ### 1.3 Establish functions
-1. The machine should be able to detect the points in order to start the game.
+1. The machine should be able to detect the token in order to start the game.
 2. The machine should be able to count the number of points at the end of each game.
 3. The machine can detect the gestures in the form of wireless connectivity.
 
