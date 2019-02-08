@@ -41,22 +41,23 @@ prepare a list of design objectives
 
 ## Pair-Wise Comparison Chart (PCC)
 
-Objectives|safety|standard parts|user-friendly|rugged|score
--|-|-|-|-|-
-safety|***|1|1|1|3
-standard parts|0|***|0|1|1
-user-friendly|0|1|1|***|2
-rugged|0|0|0|0|***
-
+Objectives|safety|standard parts|user-friendly|rugged|interactive|score
+-|-|-|-|-|-|-
+safety |***|1|1|1|1|4
+standard parts |0|***|0|1|1|2
+user-friendly |0|1|1|***|1|3
+rugged |0|0|0|***|0|0
+interactive |0|1|0|1|***|2
 
 ## Rank the objectives in order of decreasing value of importance and the list is
 1. Safety
-2. standard parts
-3. economical
-4. Rugged
+2. user friendly
+3. interactive
+4. standard parts
+5.rugged
 
 ### Problem definition version 1.1
-### "Design a gesture-controlled gaming machine which ensures safe operations and should be user-friendly ,the parts should be replaceable as well as economical and rugged".
+### "Design a gesture-controlled gaming machine which ensures safe operations and should be user-friendly ,the parts should be replaceable as well as economical and rugged,the machine should be interactive according to the gestures
 
 
 ### 1.3 Identify constraints 
@@ -83,7 +84,7 @@ rugged|0|0|0|0|***
 ### Problem definition version 1.3 
 
 
-### "Design a gesture-controlled gaming machine which ensures safe operations and should be user-friendly , as well as economical and rugged replaceable parts are to be used. It should be able to detect the gestures in the form of wireless and also detect the points to play the game.The machine at the end should be able to count the number of points.The weight of the machine should not exceed 5 kg with the dimension 20inch-17inch-26inch.The cost of the machine should not exceed INR 4000 and the should be completed within 2 months,wireless connectivity must function smoothly ". 
+### "Design a gesture-controlled gaming machine which ensures safe operations and should be user-friendly , as well as economical and rugged ,replaceable parts are to be used. It should be able to detect the gestures in the form of wireless and also detect the points to play the game.The machine at the end should be able to count the number of points.The weight of the machine should not exceed 5 kg with the dimension 20inch-17inch-26inch.The cost of the machine should not exceed INR 4000 and the should be completed within 2 months". 
 
 
 
