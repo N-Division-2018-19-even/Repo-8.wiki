@@ -30,10 +30,10 @@ prepare a list of design objectives
 
  sl.no | Objectives 
 -|-
-01.|Rack and pinon are used to randomly move the ball.
-02.|If a ball drops into the collector just after the drop ,the display console should add-up a point
+01.|The machine should be interactive to the user.
+02.|machine should be user-friendly.
 03.|Gaming machine must be rugged
-04.|The connectivity of the device(connected) should be smooth enough to control.
+04.|wireless connectivity
 
 
 ### 1.2 Prioritize the identified design objectives
@@ -41,10 +41,10 @@ prepare a list of design objectives
 
 ## Pair-Wise Comparison Chart (PCC)
 
-Objectives|safety|standard parts|user-friendly|rugged|interactive|score
+Objectives|safety|wireless connectivity|user-friendly|rugged|interactive|score
 -|-|-|-|-|-|-
 safety |***|1|1|1|1|4
-standard parts |0|***|0|1|1|2
+wireless connectivity|0|***|0|1|1|2
 user-friendly |0|1|1|***|1|3
 rugged |0|0|0|***|0|0
 interactive |0|1|0|1|***|2
@@ -53,7 +53,7 @@ interactive |0|1|0|1|***|2
 1. Safety
 2. user friendly
 3. interactive
-4. standard parts
+4. wireless connectivity
 5. rugged
 
 ### Problem definition version 1.1
