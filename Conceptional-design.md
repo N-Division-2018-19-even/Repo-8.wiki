@@ -33,6 +33,14 @@ SL NO|USER INTERACTION|SYSTEM BEHAVIOR
 
 ## MAIN FUNCTIONS OF THE SYSTEM
 
+1.The machine should be able to detect the token in order to start the game.
+
+
+2.The machine should be able to count the number of points at the end of each game.
+
+
+3.The machine can detect the gestures in the form of wireless connectivity.
+
 
 
 
