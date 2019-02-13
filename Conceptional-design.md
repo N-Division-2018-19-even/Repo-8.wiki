@@ -39,6 +39,12 @@ SL NO|USER INTERACTION|SYSTEM BEHAVIOR
 
 ## GLASS BOX
 
+![](https://user-images.githubusercontent.com/46956620/52697085-9ef58080-2f96-11e9-95f3-195da51faff0.PNG)
+
+
+
+## 
+
 
 
 
