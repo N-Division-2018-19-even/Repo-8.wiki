@@ -53,8 +53,16 @@ SL NO|USER INTERACTION|SYSTEM BEHAVIOR
 
 ## CONCEPTIONAL DESIGN
 
-
+## 1
 ![](https://user-images.githubusercontent.com/46956620/52697558-b4b77580-2f97-11e9-863b-7400df624e28.jpeg)
+
+
+## 2
+![](https://user-images.githubusercontent.com/46956620/52697679-f21c0300-2f97-11e9-9a0b-4c5247c7f2b6.jpeg)
+
+
+
+
 
 
 
