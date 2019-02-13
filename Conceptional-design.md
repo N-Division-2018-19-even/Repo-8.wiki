@@ -18,6 +18,29 @@ SL NO|USER INTERACTION|SYSTEM BEHAVIOR
 |||*Notify player
 |||*Display(if lost):--Better Luck Next Time
 
+## FUNCTIONAL TREE
+
+
+
+![](https://user-images.githubusercontent.com/46956620/52696271-9e5bea80-2f94-11e9-9b6c-1fda75895a3e.PNG)
+
+
+
+## BLACK BOX
+
+
+![](https://user-images.githubusercontent.com/46956620/52696702-a4060000-2f95-11e9-9c78-6a0fbdf5ea9f.png)
+
+## MAIN FUNCTIONS OF THE SYSTEM
+
+
+
+
+
+## GLASS BOX
+
+
+
 
 
 
