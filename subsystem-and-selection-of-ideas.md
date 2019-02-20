@@ -54,24 +54,24 @@ sl.no| Subsystem name
 
 a|sub system 2
 -|-
-Energy Interaction|-
-Data Interaction|+
+Energy Interaction|+
+Data Interaction|-
 Material Interaction|+
 Spatial Interaction|+
 
 
-explaination: There is no energy interaction between loading unit and controlling unit as well as with notification unit. exchange of data takes place between  the notification unit and controlling unit with the loading unit.
-The ball moves from the loading unit to controlling unit but not with notification unit.There is spatial interaction with the controlling as well as notification unit through the path of the ball travelling .
+explaination: There is flow of energy from loading unit to controlling unit in the form of freely falling ball,
+there is no data flowing between both the systems. There is material interaction in form of ball from loading unit to controlling unit.
 
 
  |sub system 2|
 
 a|sub system 1
 -|-
-Energy Interaction|-
-Data Interaction|+
+Energy Interaction|+
+Data Interaction|-
 Material Interaction|+
 Spatial Interaction|+
 
-explaination: There is no energy change between the loading and notification unit with that of controlling unit.The exchange of data takes place between the three subsystems. Ball interacts with the loading unit but not with the notification unit , there is a spatial interaction among all the three subsystems .
-
+explaination: There is flow of energy from loading unit to controlling unit in the form of freely falling ball,
+there is no data flowing between both the systems. There is material interaction in form of ball from loading unit to controlling unit
