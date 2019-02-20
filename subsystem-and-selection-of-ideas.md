@@ -50,9 +50,9 @@ sl.no| Subsystem name
 2.|Controlling unit
 
 
- |sub system 1|
+###  |loading unit|
 
-a|sub system 2
+a|controlling unit
 -|-
 Energy Interaction|+
 Data Interaction|-
@@ -61,12 +61,12 @@ Spatial Interaction|+
 
 
 explaination: There is flow of energy from loading unit to controlling unit in the form of freely falling ball,
-there is no data flowing between both the systems. There is material interaction in form of ball from loading unit to controlling unit.
+there is no data flowing between both the systems. There is material interaction in form of ball from loading unit to controlling unit.There is connection between loading unit and controlling unit  through plastic sheets
 
 
- |sub system 2|
+ ### |controlling unit|
 
-a|sub system 1
+a|loading unit
 -|-
 Energy Interaction|+
 Data Interaction|-
@@ -74,4 +74,4 @@ Material Interaction|+
 Spatial Interaction|+
 
 explaination: There is flow of energy from loading unit to controlling unit in the form of freely falling ball,
-there is no data flowing between both the systems. There is material interaction in form of ball from loading unit to controlling unit
+there is no data flowing between both the systems. There is material interaction in form of ball from loading unit to controlling unit.There is connection between loading unit and controlling unit  through plastic sheets.
