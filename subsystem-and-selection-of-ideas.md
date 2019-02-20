@@ -1,10 +1,17 @@
+##  weightage for stated objectives 
+
+
+
 ![](https://user-images.githubusercontent.com/46932228/53080034-c790f380-351d-11e9-9f06-e27d5b591739.PNG)
+
 
 ![](https://user-images.githubusercontent.com/46932228/53080518-e04dd900-351e-11e9-9c84-25c8cc3c0df6.PNG)
 
 ![](https://user-images.githubusercontent.com/46932228/53080603-0b382d00-351f-11e9-9cf1-07427e8d498e.PNG)
 
 ![](https://user-images.githubusercontent.com/46932228/53080773-6f5af100-351f-11e9-8b31-c573d7effef2.PNG)
+
+![](https://user-images.githubusercontent.com/46932228/53080927-c95bb680-351f-11e9-8ec9-82030cc94ad4.PNG)
 
 
 
