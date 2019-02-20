@@ -1,3 +1,25 @@
+## CONCEPTIONAL DESIGN
+DESIGN 1
+![](https://user-images.githubusercontent.com/46932228/53081244-71717f80-3520-11e9-8904-deaff925d749.jpg)
+
+
+DESIGN 2
+![](https://user-images.githubusercontent.com/46932228/53081391-c7debe00-3520-11e9-9668-96c5e7b40559.jpg)
+
+
+DESIGN 3
+![](https://user-images.githubusercontent.com/46932228/53081791-8a2e6500-3521-11e9-8dfa-4e5eec666b67.jpg)
+
+
+DESIGN 4
+![](https://user-images.githubusercontent.com/46932228/53081958-e2fdfd80-3521-11e9-9b6f-00ca624df330.jpg)
+
+
+
+
+
+
+
 ##  weightage for stated objectives 
 
 
