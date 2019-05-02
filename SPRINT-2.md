@@ -2,14 +2,14 @@
 # Fabrication plan
 
 # Things required
-8. PVC pipes
+1. PVC pipes
 2. steel pipes 
-1. DC motor
-3. pinion
-1. rack
-2. dammy shaft
-1. acrylic sheet
-1. plywood
+3. DC motor
+4. pinion
+5. rack
+6. dammy shaft
+7. acrylic sheet
+8. plywood
 
   ## Fabrication plan
 When the ball drops from the circular mesh it overcomes the obstacles.The user controls the movement of the rack & pinion with the help of bluetooth & then catches the ball accordingly.
