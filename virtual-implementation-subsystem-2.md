@@ -12,3 +12,6 @@
 ## Bill of material
 ![](https://user-images.githubusercontent.com/46954351/57359798-2d446180-7196-11e9-84a8-e9ba7fe6a4e7.PNG)
 
+## 3D Model
+
+![](https://user-images.githubusercontent.com/46954351/57360315-75b04f00-7197-11e9-8b24-2b4bc767c31f.png)
