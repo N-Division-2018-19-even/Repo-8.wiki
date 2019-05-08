@@ -4,6 +4,12 @@
 
 ## 3D model
 
+![](https://user-images.githubusercontent.com/46954351/57354028-f36c5e80-7187-11e9-89e3-ee79423193bb.PNG)
+
+## Sprint 1
+
+
+
 
 
 
