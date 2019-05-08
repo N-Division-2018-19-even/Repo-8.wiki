@@ -19,7 +19,7 @@ Questions such as| Answers | Category
 9.What is the time duration required for completion of the project?| 2 months | Constraints
 10.What all gestures can the machine detect?| Wireless| Establish functions
 11.Does the machine count the number of points at the end?| Yes | Establish functions
-12.What all things can it detect?| token | Establish functions
+12.What all things can it detect?| ball | Establish functions
 
 
 ### Obtain the information through basic survey and customer interaction and arrive at requirements
