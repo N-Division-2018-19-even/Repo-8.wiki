@@ -27,8 +27,7 @@ SL NO|USER INTERACTION|SYSTEM BEHAVIOR
 
 ## BLACK BOX
 
-
-![](https://user-images.githubusercontent.com/46956620/52696702-a4060000-2f95-11e9-9c78-6a0fbdf5ea9f.png)
+![](https://user-images.githubusercontent.com/46954351/57360623-333b4200-7198-11e9-9334-bb90ab628bd9.PNG)
 
 ## MAIN FUNCTIONS OF THE SYSTEM
 
