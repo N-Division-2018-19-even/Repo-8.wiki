@@ -7,14 +7,13 @@
 
 SL NO|USER INTERACTION|SYSTEM BEHAVIOR
 -|-|-
-
 1.|Ball to be inserted |*Accept the ball
 |||*Store the ball 
 |||*Pass the ball
-3.| Rotatory part| *Accept the ball
+2.| Rotatory part| *Accept the ball
 |||*Rotate the ball
 |||*Drop the ball downwards
-4.| Holder(catcher)|* Catch the ball
+3.| Holder(catcher)|* Catch the ball
 |||*Store the ball
 
 
