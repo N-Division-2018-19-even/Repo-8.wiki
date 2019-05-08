@@ -74,4 +74,4 @@ Material Interaction|+
 Spatial Interaction|+
 
 explaination: There is flow of energy from loading unit to controlling unit in the form of freely falling ball,
-there is no data flowing between both the systems. There is material interaction in form of ball from loading unit to controlling unit.There is connection between loading unit and controlling unit  through plastic sheets.
+there is no data flowing between both the systems. There is material interaction in form of ball from loading unit to controlling unit.There is connection between loading unit and controlling unit  through foam box.
