@@ -8,6 +8,8 @@
 
 ## Sprint 1
 
+![](https://user-images.githubusercontent.com/46954351/57354122-49410680-7188-11e9-88a6-27d0d982c5ae.jpg)
+
 
 
 
