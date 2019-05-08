@@ -1,7 +1,7 @@
 ### Problem definition 
 
 
-### "Design a gesture-controlled gaming machine which ensures safe operations and should be user-friendly , as well as rugged ,replaceable parts are to be used. It should be able to detect the gestures in the form of wireless and also detect the points to play the game.The machine at the end should be able to count the number of points.The weight of the machine should not exceed 5 kg with the dimension 20inch-17inch-26inch.The cost of the machine should not exceed INR 4000 and the should be completed within 2 months". 
+### "Design a gesture-controlled gaming machine which ensures safe operations and should be user-friendly , as well as rugged ,replaceable parts are to be used. It should be able to detect the gestures in the form of wireless.The weight of the machine should not exceed 5 kg with the dimension 30cm-30cm-45cm.The cost of the machine should not exceed INR 2500 and the should be completed within 2 months".
 # USER VS SYSTEM BEHAVIOR
 
 
