@@ -14,8 +14,8 @@ Questions such as| Answers | Category
 4.For what purpose is the machine developed? | Entertainment | objectives
 5.For what maximum weight is the prototype designed?| 5 Kg| Constraints
 6.What is the duration for each game?|1 min| Constraints
-7.What is the  budget of this project?| Rs 4,000| Constraints
-8.What should be the dimensions of the machine?|20inch-17inch-26inch| Constraints
+7.What is the  budget of this project?| Rs 2,500| Constraints
+8.What should be the dimensions of the machine?|30cm-30cm-45cm| Constraints
 9.What is the time duration required for completion of the project?| 2 months | Constraints
 10.What all gestures can the machine detect?| Wireless| Establish functions
 11.Does the machine count the number of points at the end?| Yes | Establish functions
@@ -60,30 +60,29 @@ interactive |0|1|0|1|***|2
 ### "Design a gesture-controlled gaming machine which ensures safe operations and should be user-friendly ,the parts should be replaceable as well as  and rugged.
 
 ### 1.3 Identify constraints 
-1.Estimated cost of machine should not exceed INR 4000/-
+1.Estimated cost of machine should not exceed INR 2500/-
 
 2.Weight of machine should not exceed 5 Kg.
 
 3.Time duration for the completion of project should not exceed 2 months.
 
-4.Dimensions of the machine should be 20inch-17inch-26inch
+4.Dimensions of the machine should be 30cm-30cm-45cm
 
 ### Revised problem definition 1.2:
 
 
-###  "Design a gesture-controlled gaming machine which ensures safe operations and should be user-friendly , as well as  rugged . The cost of the machine should not exceed INR 4000 and should have a compatible weight of maximum 5 Kg and dimensions nearly 30cm-30cm-45cm. parts used should be so that they can be replaceable, it should be able to detect the gestures in the form of wireless. The project should be completed within 2 months".
+###  "Design a gesture-controlled gaming machine which ensures safe operations and should be user-friendly , as well as  rugged . The cost of the machine should not exceed INR 2500 and should have a compatible weight of maximum 5 Kg and dimensions nearly 30cm-30cm-45cm. parts used should be so that they can be replaceable, it should be able to detect the gestures in the form of wireless. The project should be completed within 2 months".
 
 
 
 ### 1.3 Establish functions
-1. The machine should be able to detect the token in order to start the game.
-2. The machine should be able to count the number of points at the end of each game.
-3. The machine can detect the gestures in the form of wireless connectivity.
+1. The machine should start before the user controls it.
+2. The machine can detect the gestures in the form of wireless connectivity.
 
 ### Problem definition version 1.3 
 
 
-### "Design a gesture-controlled gaming machine which ensures safe operations and should be user-friendly , as well as rugged ,replaceable parts are to be used. It should be able to detect the gestures in the form of wireless.The weight of the machine should not exceed 5 kg with the dimension 30cm-30cm-45cm.The cost of the machine should not exceed INR 4000 and the should be completed within 2 months". 
+### "Design a gesture-controlled gaming machine which ensures safe operations and should be user-friendly , as well as rugged ,replaceable parts are to be used. It should be able to detect the gestures in the form of wireless.The weight of the machine should not exceed 5 kg with the dimension 30cm-30cm-45cm.The cost of the machine should not exceed INR 2500 and the should be completed within 2 months". 
 
 
 
