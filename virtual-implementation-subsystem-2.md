@@ -10,5 +10,5 @@
 ![](https://user-images.githubusercontent.com/46954351/57359671-e3f41200-7195-11e9-8285-03c62c914620.png)
 
 ## Bill of material
-
+![](https://user-images.githubusercontent.com/46954351/57359798-2d446180-7196-11e9-84a8-e9ba7fe6a4e7.PNG)
 
